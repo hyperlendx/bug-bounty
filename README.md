@@ -36,4 +36,7 @@ Known commonly reported issues:
 - globalPause on hyperlendPairDeployer is no-op
 - Isolated pair swapper ERC20 allowances accumulateds and remains after swapper removal
 - xHYPE isolated market oracle might be temporarily stale
-- 
+- wstHYPE/kHYPE emergency price source on dual fallback oracle
+- Aave v3.7 upstream diffs
+- No > 0 and staleness checks on certain oracles
+- Allowance/permit frontrunning griefing
