@@ -12,7 +12,7 @@ Update (19/5/2025): DDoS attacks on the UI/API/RPCs are not in-scope!
 
 Update (13/3/2026): If you are submitting AI-generated reports, please at least verify that the contracts you are reporting are deployed on mainnet (see the scope above) and not old deprecated code on github.
 
-Update (21/12/2026): We're receiving a large volume of reports, so response time might be longer for low severity or known issue reports.
+Update (21/12/2026): We're receiving a large volume of AI-generated reports, so response time might be longer for low severity or known issue reports.
 
 For isolated markets, only critical issues (loss of user funds) are eligible for the payout.
 
